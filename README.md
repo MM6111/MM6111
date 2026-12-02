@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Mohamed Mostafa 👋
 
-<!--
-**MM6111/MM6111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student at the **German University in Cairo (GUC)**, with a strong interest in **Artificial Intelligence** and **data science**.
 
-Here are some ideas to get you started:
+## Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Learning AI and data science in **GCI World 2026**, run by the Matsuo-Iwasawa Lab at The University of Tokyo
+- Working on **MAGYM Logistics**, a team project for Databases I (CSEN 501) at GUC
+
+## Projects
+
+### [MAGYM Logistics](https://github.com/MM6111/magym-logistics)
+
+*SQL Server (T-SQL) · Python (Flask)*
+
+A multi-vendor delivery platform connecting customers, restaurants, pharmacies and riders. I built the admin dashboard of the web app: platform health checks, zone management and comparison, rider management, and daily revenue reports.
+
+### DoorDash
+
+*Java · JavaFX*
+
+A competitive multiplayer board game built in a 4-person team, with an object-oriented game engine and an event-driven JavaFX GUI.
+
+## Tech
+
+- **Languages:** Java · Python · C · SQL (T-SQL)
+- **Frameworks and databases:** JavaFX · Flask · Microsoft SQL Server
+- **Tools:** GitHub · IntelliJ IDEA · Eclipse · Visual Studio · MATLAB
+- **Coursework:** Data Structures and Algorithms · Databases · Haskell · Prolog · VHDL
+
+## Education
+
+**B.Sc. in Computer Science and Engineering**, German University in Cairo (2025 – expected 2029)
+
+Fully funded scholarships: Ministry of Higher Education (GUC) and USAID Scholars Program (AUC)
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/mm611)
