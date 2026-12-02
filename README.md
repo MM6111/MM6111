@@ -1,45 +1,29 @@
-# Hi, I'm Mohamed Mostafa 👋
+## Mohamed Mostafa Hassan
 
-Computer Science and Engineering student at the **German University in Cairo (GUC)**, with a strong interest in **Artificial Intelligence** and **data science**.
+**Computer Science & Engineering student at the German University in Cairo** · New Cairo, Egypt
 
-## Currently
+I'm working toward AI and data science. Right now that means machine learning fundamentals in GCI World 2026 at the Matsuo-Iwasawa Lab (University of Tokyo), alongside team projects in databases, Java, and logic and functional programming.
 
-- Learning AI and data science in **GCI World 2026**, run by the Matsuo-Iwasawa Lab at The University of Tokyo
-- Working on **MAGYM Logistics**, a team project for Databases I (CSEN 501) at GUC
+### Selected projects
 
-## Projects
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**MAGYM Logistics**](https://github.com/MM6111/magym-logistics) | Multi-vendor delivery platform with a 25-table SQL Server database and a Flask web app. I built the admin dashboard: platform health, zones, riders and revenue reports. | T-SQL · Python · Flask |
+| [**DooRDasH**](https://github.com/MM6111/doordash-board-game) | Turn-based board game with an object-oriented engine, a JavaFX interface and 165 JUnit tests. | Java · JavaFX · JUnit |
+| [**Restaurant Planning System**](https://github.com/MM6111/restaurant-planning-system) | Reservation scheduler in Prolog that respects table, time and staffing constraints, plus a supply and expense planner in Haskell. | Prolog · Haskell |
 
-### [MAGYM Logistics](https://github.com/MM6111/magym-logistics)
+All three are team projects from GUC courses.
 
-*SQL Server (T-SQL) · Python (Flask)*
+### Toolkit
 
-A multi-vendor delivery platform connecting customers, restaurants, pharmacies and riders. I built the admin dashboard of the web app: platform health checks, zone management and comparison, rider management, and daily revenue reports.
+Java · Python · C · SQL (T-SQL) · JavaFX · Flask · Microsoft SQL Server · Git & GitHub · IntelliJ IDEA · MATLAB
 
-### [Restaurant Planning System](https://github.com/MM6111/restaurant-planning-system)
+### Education
 
-*Prolog · Haskell*
-
-A team project for Concepts of Programming Languages (CSEN 403) at GUC. A Prolog scheduler books restaurant reservations under table, time-slot and staffing constraints and exports the schedule and shopping list to CSV. Haskell functions plan ingredient deliveries and summarize expenses using recursive data types.
-
-### DoorDash
-
-*Java · JavaFX*
-
-A competitive multiplayer board game built in a 4-person team, with an object-oriented game engine and an event-driven JavaFX GUI.
-
-## Tech
-
-- **Languages:** Java · Python · C · SQL (T-SQL)
-- **Frameworks and databases:** JavaFX · Flask · Microsoft SQL Server
-- **Tools:** GitHub · IntelliJ IDEA · Eclipse · Visual Studio · MATLAB
-- **Coursework:** Data Structures and Algorithms · Databases · Haskell · Prolog · VHDL
-
-## Education
-
-**B.Sc. in Computer Science and Engineering**, German University in Cairo (2025 – expected 2029)
+**B.Sc. Computer Science & Engineering**, German University in Cairo · 2025 – 2029 (expected)
 
 Fully funded scholarships: Ministry of Higher Education (GUC) and USAID Scholars Program (AUC)
 
-## Connect
+### Contact
 
 [LinkedIn](https://linkedin.com/in/mm611)
