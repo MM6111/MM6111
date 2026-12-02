@@ -15,6 +15,12 @@ Computer Science and Engineering student at the **German University in Cairo (GU
 
 A multi-vendor delivery platform connecting customers, restaurants, pharmacies and riders. I built the admin dashboard of the web app: platform health checks, zone management and comparison, rider management, and daily revenue reports.
 
+### [Restaurant Planning System](https://github.com/MM6111/restaurant-planning-system)
+
+*Prolog · Haskell*
+
+A team project for Concepts of Programming Languages (CSEN 403) at GUC. A Prolog scheduler books restaurant reservations under table, time-slot and staffing constraints and exports the schedule and shopping list to CSV. Haskell functions plan ingredient deliveries and summarize expenses using recursive data types.
+
 ### DoorDash
 
 *Java · JavaFX*
