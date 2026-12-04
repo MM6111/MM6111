@@ -10,8 +10,8 @@ I'm working toward AI and data science. Right now that means machine learning fu
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**MAGYM Logistics**](https://mm6111.github.io/projects/magym-logistics/) · [code](https://github.com/MM6111/magym-logistics) | Multi-vendor delivery platform with a 25-table SQL Server database and a Flask web app. I built the admin dashboard: platform health, zones, riders and revenue reports. | T-SQL · Python · Flask |
-| [**DooRDasH**](https://mm6111.github.io/projects/doordash/) · [code](https://github.com/MM6111/doordash-board-game) | Turn-based board game with an object-oriented engine, a JavaFX interface and 165 JUnit tests. | Java · JavaFX · JUnit |
+| [**MAGYM Logistics**](https://mm6111.github.io/projects/magym-logistics/) · [code](https://github.com/MM6111/magym-logistics) · [live app](https://mm6111.github.io/projects/magym-logistics/live/) | Multi-vendor delivery platform with a 25-table SQL Server database and a Flask web app. I built the database's setup and its zone and moderation procedures, and the admin's insight pages: platform health, zones, daily revenue, rider rankings and the market. | T-SQL · Python · Flask |
+| [**DooRDasH**](https://mm6111.github.io/projects/doordash/) · [code](https://github.com/MM6111/doordash-board-game) · [play it](https://mm6111.github.io/projects/doordash/play/) | Turn-based two-player board game with an object-oriented engine, a JavaFX interface and 165 JUnit tests. | Java · JavaFX · JUnit |
 | [**Restaurant Planning System**](https://mm6111.github.io/projects/restaurant-planner/) · [code](https://github.com/MM6111/restaurant-planning-system) · [live demo](https://mm6111.github.io/projects/restaurant-planner/demo/) | Reservation scheduler in Prolog that respects table, time and staffing constraints, plus a supply and expense planner in Haskell. | Prolog · Haskell |
 
 All three are team projects from GUC courses.
