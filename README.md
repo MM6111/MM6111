@@ -30,4 +30,4 @@ Fully funded scholarships: Ministry of Higher Education (GUC) and USAID Scholars
 
 ### Contact
 
-[Portfolio](https://mm6111.github.io) · [LinkedIn](https://linkedin.com/in/mm611) · [Email](mailto:mohamed.mostafa200300400@gmail.com) · [CV (PDF)](https://mm6111.github.io/cv/Mohamed_Mostafa_Hassan_CV.pdf)
+[Portfolio](https://mm6111.github.io) · [LinkedIn](https://linkedin.com/in/mm611) · [Email](mailto:mohamed.mostafa.cse@gmail.com) · [CV (PDF)](https://mm6111.github.io/cv/Mohamed_Mostafa_Hassan_CV.pdf)
